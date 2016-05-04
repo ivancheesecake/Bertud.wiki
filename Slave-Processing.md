@@ -1,6 +1,9 @@
 The steps below are performed by the slave.
 
-1. Prepare inputs
+import Masking as ma
+import PrepareInputs as pi
+
+1. Prepare inputs - pi.prepareInputs()
 2. Generate initial mask -  ma.generateInitialMask()
 3. Generate markers for watershed segmentation - ma.generateInitialMarkers()
 4. Perform Watershed segmentation - ma.watershed2()
