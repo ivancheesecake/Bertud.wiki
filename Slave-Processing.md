@@ -1,8 +1,8 @@
 The steps below are performed by the slave.
 
-> import Masking as ma
-> import PrepareInputs as pi
-> import BoundaryRegularizationV2 as br
+`import Masking as ma
+import PrepareInputs as pi
+import BoundaryRegularizationV2 as br`
 
 1. Prepare inputs - `pi.prepareInputs()`
 2. Generate initial mask -  `ma.generateInitialMask()`
