@@ -1,6 +1,7 @@
 The steps below are performed by the slave.
 
-`import Masking as ma` 
+`import Masking as ma`
+ 
 `import PrepareInputs as pi`
 
 1. Prepare inputs - `pi.prepareInputs()`
